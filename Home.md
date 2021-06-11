@@ -12,7 +12,7 @@ As of right now the project consists of a simple recycler view to allow for test
 
 This project only consists of myself as designer and programmer. Sample code was used and eventually replaced from the android codelab [room with a view](https://developer.android.com/codelabs/android-room-with-a-view#0). I also pulled from previous projects that I felt didn't necessitate a place on this portfolio since they were of a lower quality than I'm comfortable displaying. 
 
-I learned a lot through the course of this project's development about recycler views, the MVVM model, and the Room database library. 
+I learned a lot through the course of this project's development about recycler views, the MVVM model, and the Room database library. I plan to continue development on this project throughout the summer of 2021
 
 ## Design documents
 
