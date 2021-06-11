@@ -2,7 +2,7 @@ Welcome to wiki for my 2021 capstone project, DDapp.
 
 On this wiki you'll find an overview of the app, code samples, and development/design documents. 
 
-In the future this page will be linked to by another repository that will serve as my portfolio.
+In the future this page will be linked to by another repository that will serve as my portfolio. Since I have only one project, this is essentially my portfolio in it's entirety 
 
 ## Overview
 
