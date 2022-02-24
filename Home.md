@@ -69,7 +69,7 @@ This class holds references to the CharacterDAO, a list of all characters in the
 
 ### RoomDB
 
-This RoomDatabase class creates a new database when the app first is opened after installation. If there is no database yet, the new database is populated with test data. Currently it runs on the main thread since the amount of data being processed is small, but in the future the database could be built and queried on a new thread.
+This RoomDatabase class creates a new database when the app first is opened after installation, or a reference to the existing database if one already has been created. If there is no database yet, the new database is populated with test data. Currently it runs on the main thread since the amount of data being processed is small, but in the future the database could be built and queried on a new thread.
 
 
 
