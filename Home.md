@@ -41,6 +41,14 @@ This fragment is used to display a clicked character's data to the user. This fr
 
 This fragment also provides the user the ability to delete and modify characters via the action bar's options menu. These operations are facilitated by the DetailsViewModel and EditCharacterActivity activity.
 
+### NewCharacterActivity
+
+This activity is responsible for allowing users to add new characters. It uses application context to pass user inputted character data to the MainActivity, where it is then inserted using the insert method in DetailsViewModel.
+
+### EditCharacterActivity
+
+This activity is responsible for allowing users to add edit existing characters from the DetailsFragment. Existing character data is put into a bundle which is then used to populate a scroll view of EditText fields. Users can then change the fields as they wish and save their changes. Application context is used to return the new data to the DetailsFragment, which then uses the update method to update the database.
+
 ## Backend
 
 The backend consists of a recycler view adapter, a view model, a Room entity class, a Data Access Object, a repository class, and a RoomDatabase class.
