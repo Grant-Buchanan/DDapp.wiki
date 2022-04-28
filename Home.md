@@ -8,7 +8,7 @@ In the future this page will be linked to by another repository that will serve 
 
 DDapp is a java based android app that seeks to let users catalogue and manage Dungeons and Dragons character sheets on their mobile device. It consists of a frontend to allow users to view, add, and delete character sheets, and a backend RoomDatabase to handle storing character data.
 
-This project consists only of myself as designer and programmer. Sample code was used and eventually replaced from the android codelab [room with a view](https://developer.android.com/codelabs/android-room-with-a-view#0). I also pulled from previous projects that I felt didn't necessitated a place on this portfolio since they were of a lower quality than I'm comfortable displaying. 
+This project consists only of myself as designer and programmer.
 
 ## Design documents
 
