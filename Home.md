@@ -13,10 +13,9 @@ This project consists only of myself as designer and programmer.
 
 All design documents can be found under Master -> Documentation.
 
-
 ### Paper prototype
 
-This is a mockup of what the app will eventually look like.
+This is a rough paper prototype of the app.
 
 ### Pictures
 
